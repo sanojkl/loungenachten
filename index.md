@@ -19,7 +19,7 @@ Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, 
 | [Hannover](/sources2026/hannover.jpeg)         | 06-16    | 08-18  | 08-18  | 06-16    | 10-21:30 |
 | [Köln](/sources2026/koeln.jpeg)                | 06:30-16 | 07-18  | 07-18  | 06:30-16 | 10-21    |
 | Leipzig                                        |          |        |        |        |            |
-| [Mannheim](https://zug.network/@Lili/117728009710710691)  | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
+| [Mannheim](/sources2026/mannheim.jpg)  | 07-16  | 08-18  | 08-18  | 07-16  | 10-21    |
 | München                                        |        |        |        |        |          |
 | Nürnberg                                       |        |        |        |        |          |
 | [Stuttgart](/sources2026/ts.jpeg)              | 06-16  | 08-18  | 08-18  | 06-16  | 10-20    |
