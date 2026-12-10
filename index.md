@@ -12,7 +12,7 @@ Deine Lounge fehlt noch? gerne als Issue oder Pull Request im GitHub eintragen, 
 |------------------------------------------------|----------|--------|--------|----------|----------|
 | [Berlin](/sources2026/Berlin.jpeg)             | 06-16    | 06-18  | 06-18  | 06-16    | 10-22    |
 | Dresden                                        |          |        |        |          |          |
-| Düsseldorf                                     |          |        |        |          |          |
+| [Düsseldorf](/sources2026/kd.jpeg)             | 07-16    | 08-18  | 08-18  | 07-16    | 10-20    |
 | [Frankfurt(Main) Hbf](/sources2026/frankfurt.jpg)| 06-16  | 06-18  | 06-18  | 06-16    | 10-22    |
 | [Frankfurt Flughafen](/sources2026/fflf.jpeg)  | 06-16    | 06-18  | 06-18  | 06-16    |  10-22   |
 | Hamburg                                        |          |        |        |          |          |
